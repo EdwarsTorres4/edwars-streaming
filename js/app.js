@@ -14,7 +14,14 @@ const services = [
   {name:'Duolingo',category:'productividad',label:'Productividad',icon:'文',description:'Herramientas para aprender idiomas.'},
   {name:'Antivirus',category:'software',label:'Software',icon:'⌑',description:'Consulta opciones de protección digital.'},
   {name:'Windows',category:'software',label:'Software',icon:'⊞',description:'Consulta opciones de licenciamiento.'},
-  {name:'VPN',category:'software',label:'Software',icon:'◇',description:'Consulta soluciones de privacidad y conexión.'}
+  {name:'VPN',category:'software',label:'Software',icon:'◇',description:'Consulta soluciones de privacidad y conexión.'},
+  {name:'DGO',category:'streaming',label:'Streaming',icon:'D',description:'Televisión en vivo y entretenimiento.'},
+  {name:'ViX',category:'streaming',label:'Streaming',icon:'V',description:'Películas, series y contenido en español.'},
+  {name:'Viki Rakuten',category:'streaming',label:'Streaming',icon:'V',description:'Series y películas asiáticas con subtítulos.'},
+  {name:'CapCut',category:'productividad',label:'Productividad',icon:'C',description:'Edición de video y herramientas creativas.'},
+  {name:'ChatGPT',category:'productividad',label:'Productividad',icon:'AI',description:'Asistente de inteligencia artificial.'},
+  {name:'Claude',category:'productividad',label:'Productividad',icon:'AI',description:'Asistente de inteligencia artificial para escritura y análisis.'},
+  {name:'Turnitin',category:'productividad',label:'Productividad',icon:'T',description:'Herramientas de revisión de similitud académica.'},
 ];
 
 const productGrid = document.getElementById('productGrid');
